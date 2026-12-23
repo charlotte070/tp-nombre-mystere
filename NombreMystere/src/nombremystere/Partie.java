@@ -16,4 +16,15 @@ public class Partie {
         this.nombreSecret = nombreSecret;
         this.essais = 0;
     }
+    public void proposer (int nombre){
+        essais++;
+        if (nombre < nombreSecret){
+            System.out.println(nombre + " : c'est plus grand");
+        }else if (nombre > nombreSecret){
+            System.out.println(nombre + " : c'est plus petit");
+        }else {
+            System.out.println( nombre + ": Bravo c'est le bon nombre");
+            
+        }
+    }
 }
