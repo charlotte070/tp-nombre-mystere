@@ -24,7 +24,9 @@ public class Partie {
             System.out.println(nombre + " : c'est plus petit");
         }else {
             System.out.println( nombre + ": Bravo c'est le bon nombre");
-            
         }
+    }
+    public void afficher (){
+        System.out.println("Nombre d'essais: "+ essais);
     }
 }

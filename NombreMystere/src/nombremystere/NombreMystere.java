@@ -16,6 +16,7 @@ public class NombreMystere {
    partie.proposer(50);
    partie.proposer(25);
    partie.proposer(42);
+   partie.afficher();
     }
     
 }
